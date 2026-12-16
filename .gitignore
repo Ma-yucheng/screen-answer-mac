@@ -1,0 +1,7 @@
+.build/
+.vendor/
+.DS_Store
+tests/demo_question
+build/
+dist/
+*.dmg

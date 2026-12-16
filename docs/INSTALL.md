@@ -4,15 +4,15 @@
 
 | 方式 | 给对方什么 | 适合谁 | 对方需要做什么 |
 | --- | --- | --- | --- |
-| **A0. DMG 拖拽安装（最接近标准 Mac 安装体验）** | Releases 里的 `识屏答题-v1.0.0-arm64.dmg`（本地打包后位于项目根目录和 `dist/`） | Apple Silicon（M 系列芯片）Mac，macOS 14+ | 双击挂载 → 拖到 Applications → 右键打开 → 授权 → 填自己的 API Key |
-| **A. ZIP 一键安装** | Releases 里的 `识屏答题-macOS-arm64.zip`（本地打包后位于 `dist/`） | Apple Silicon，Mac，macOS 14+；或没有 /Applications 写入权限时 | 解压 → 双击 `安装.command` → 授权 → 填自己的 API Key |
+| **A0. DMG 拖拽安装（最接近标准 Mac 安装体验）** | Releases 里的 `ScreenAnswer-v1.0.0-arm64.dmg`（本地打包后位于项目根目录和 `dist/`，文件名为 `识屏答题-v1.0.0-arm64.dmg`） | Apple Silicon（M 系列芯片）Mac，macOS 14+ | 双击挂载 → 拖到 Applications → 右键打开 → 授权 → 填自己的 API Key |
+| **A. ZIP 一键安装** | Releases 里的 `ScreenAnswer-macOS-arm64.zip`（本地打包后位于 `dist/`，文件名为 `识屏答题-macOS-arm64.zip`） | Apple Silicon，Mac，macOS 14+；或没有 /Applications 写入权限时 | 解压 → 双击 `安装.command` → 授权 → 填自己的 API Key |
 | **B. 项目源码** | 本仓库源码（Code → Download ZIP 或 `git clone`） | 想改代码，或使用 Intel Mac / 其他架构 | 安装 Xcode Command Line Tools → 在终端运行 `./install.sh` |
 
 所有方式都不包含你的 API Key、历史记录或截图；对方需要用自己的 DeepSeek API Key。
 
 ## 方式 A0：DMG 拖拽安装（Apple Silicon）
 
-从本仓库 [Releases](https://github.com/Ma-yucheng/screen-answer-mac/releases/latest) 下载 `识屏答题-v1.0.0-arm64.dmg`（约 4 MB）发给对方；或者本地运行 `./Tools/make-dmg.sh` 自行打包。对方操作：
+从本仓库 [Releases](https://github.com/Ma-yucheng/screen-answer-mac/releases/latest) 下载 `ScreenAnswer-v1.0.0-arm64.dmg`（约 4 MB）发给对方；或者本地运行 `./Tools/make-dmg.sh` 自行打包。对方操作：
 
 1. 双击 DMG 挂载，会打开安装窗口，里面是「识屏答题」「Applications（应用程序）」快捷方式和「使用说明.txt」。
 2. 把 **识屏答题** 拖到 **Applications** 文件夹。
@@ -26,7 +26,7 @@ DMG 内已经带卷图标、Applications 快捷方式和「使用说明.txt」�
 
 ## 方式 A（ZIP）：一键脚本安装（Apple Silicon）
 
-从本仓库 Releases 下载 `识屏答题-macOS-arm64.zip`，通过 AirDrop、网盘、微信/QQ 等发给对方（2.5 MB 左右）；也可以在本地打包后从 `dist/` 获取。
+从本仓库 Releases 下载 `ScreenAnswer-macOS-arm64.zip`，通过 AirDrop、网盘、微信/QQ 等发给对方（2.5 MB 左右）；也可以在本地打包后从 `dist/` 获取。
 
 对方收到的操作步骤：
 
@@ -52,7 +52,7 @@ DMG 内已经带卷图标、Applications 快捷方式和「使用说明.txt」�
 
 ## 方式 B：用项目源码安装（任意架构，含 Intel）
 
-让对方从本仓库下载源码（Code → Download ZIP，或 `git clone`）；本地打包好的 `dist/识屏答题-项目源码.zip` 也可以直接发送。对方需要：
+让对方从本仓库下载源码（Code → Download ZIP、`git clone`，或 Releases 里的 `ScreenAnswer-source-v1.0.0.zip`）；本地打包好的 `dist/识屏答题-项目源码.zip` 也可以直接发送。对方需要：
 
 1. 安装 Xcode Command Line Tools（只需要编译器，不用完整 Xcode）：
 

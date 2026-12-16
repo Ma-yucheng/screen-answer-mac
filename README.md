@@ -14,9 +14,9 @@
 
 | 文件 | 用途 |
 | --- | --- |
-| `识屏答题-v1.0.0-arm64.dmg` | 双击挂载，把「识屏答题」拖进 Applications（应用程序）即可安装，适合 Apple Silicon Mac |
-| `识屏答题-macOS-arm64.zip` | 解压后双击 `安装.command`，一键安装到 `~/Applications` 并自动清除隔离属性 |
-| `识屏答题-项目源码.zip` | 源码压缩包（没有 git 也可下载）；Intel Mac 也可在目标 Mac 上用 `./install.sh` 重新编译 |
+| `ScreenAnswer-v1.0.0-arm64.dmg` | 双击挂载，把「识屏答题」拖进 Applications（应用程序）即可安装，适合 Apple Silicon Mac |
+| `ScreenAnswer-macOS-arm64.zip` | 解压后双击 `安装.command`，一键安装到 `~/Applications` 并自动清除隔离属性 |
+| `ScreenAnswer-source-v1.0.0.zip` | 源码压缩包（没有 git 也可下载）；Intel Mac 也可在目标 Mac 上用 `./install.sh` 重新编译 |
 
 要求：**macOS 14.0 及以上**；预编译包仅支持 **Apple Silicon（M 系列芯片）**。首次打开如果被 Gatekeeper 拦截，请右键应用 → 打开 → 打开（或到 系统设置 › 隐私与安全性 点「仍要打开」）。
 
